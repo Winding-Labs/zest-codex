@@ -63,15 +63,19 @@ Ask Codex `Log me into Zest`, follow the browser login, then come back and ask
 ## What it captures
 
 Sessions, messages, tool calls, models, per-turn token usage and context
-pressure. Everything is redacted on your machine before it is sent, using
+pressure. With remote sync enabled, new session uploads include a snapshot
+of plugin IDs, enabled states and available versions. The status tool shows
+the same inventory. It lists cached remote plugins separately. Only detected
+tool calls and skill reads contribute to usage. Everything is redacted on your machine before it is sent, using
 the same privacy pipeline every Zest plugin uses.
 
 ## Updating
 
     codex plugin marketplace upgrade zest
 
-The plugin also checks passively on most Zest MCP tool calls and returns the
-same command when a newer version is available.
+Zest also checks for updates when a Codex session starts and verifies the
+installed files after a marketplace refresh. After a failed refresh it can
+retry at session start after 15 minutes. The next session loads the update.
 
 ## Requirements
 
