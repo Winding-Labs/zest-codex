@@ -54,8 +54,8 @@ Ask Codex `Log me into Zest`, follow the browser login, then come back and ask
 | `disable-remote-sync` | Disable remote upload (keep capturing locally) |
 | `workspace` | View or change workspace binding |
 | `privacy` | Inspect privacy filtering |
-| `ignore` | Stop tracking a folder |
-| `unignore` | Resume tracking a folder |
+| `ignore` | Stop tracking a folder in every agent on this computer, and delete the sessions Zest has from it within about an hour, for good |
+| `unignore` | Track a folder again in every agent on this computer; within the hour, its sessions are kept |
 | `health` | Check Zest plugin health |
 | `debug` | Create a local support bundle |
 | `cleanup-legacy-alpha` | Remove old Zest Alpha install |
